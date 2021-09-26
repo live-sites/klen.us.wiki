@@ -18,5 +18,11 @@ Cleanall Theme is a high-quality HTML template that is a clean and modern design
 - lightbox
 - google-font
 
+# [Cloudfare](https://dash.cloudflare.com/)
 Web Traffic is proxied through Cloudfare, where our SSL/TLS is set up.
+
+# [Surge.sh](https://surge.sh/)
 The website itself is published on [surge.sh](https://surge.sh), a great website/file hosting service with a generous free plan.
+We also have a Github Action that redeploys the website every time we push new code to the repo.
+Found out how to set it up from here:
+https://github.com/yavisht/deploy-via-surge.sh-github-action-template
